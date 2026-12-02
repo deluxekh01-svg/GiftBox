@@ -1,0 +1,50 @@
+body {
+    background: linear-gradient(135deg, #ffccd5, #ff4d6d);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.gift-container {
+    position: relative;
+    cursor: pointer;
+}
+
+.box {
+    position: relative;
+    width: 220px;
+    height: 200px;
+    background: linear-gradient(135deg, #ff4d6d, #c9184a);
+    border-radius: 0 0 15px 15px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+}
+
+.cover {
+    position: absolute;
+    width: 240px;
+    height: 50px;
+    background: linear-gradient(135deg, #ff758f, #ff4d6d);
+    top: -50px;
+    left: -10px;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    transition: transform 0.4s ease;
+}
+
+.gift-container:hover .cover {
+    transform: translateY(-40px) rotate(-10deg);
+}
+
+.Happy_Birthday {
+    position: absolute;
+    width: 100%;
+    text-align: center;
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #fff;
+    top: -110px;
+    left: 0;
+    text-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
